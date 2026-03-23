@@ -1,0 +1,25 @@
+{
+  "name": "Jette Tørnæs",
+  "position": "Tegner",
+  "department": "Projektering",
+  "email": "jt@deberventilation.dk",
+  "phone": "",
+  "experience": "5+ år",
+  "education": "",
+  "bio": "Jette Tørnæs er tegner hos Deber Ventilation og udarbejder tekniske tegninger og dokumentation for ventilationsprojekter. Hun er specialiseret i CAD-tegning og sikrer høj præcision i alle tegninger.",
+  "image": "/api/attachments/team-portrait.png",
+  "expertise": [
+    "Teknisk tegning",
+    "CAD",
+    "Dokumentation",
+    "Projektering"
+  ],
+  "certifications": [],
+  "specialties": [
+    "Ventilationstegning",
+    "CAD-tegning",
+    "Teknisk dokumentation"
+  ],
+  "isLeader": false,
+  "order": 12
+}

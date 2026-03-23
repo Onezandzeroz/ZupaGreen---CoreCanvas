@@ -1,0 +1,25 @@
+{
+  "name": "Jane Gram",
+  "position": "Tegner",
+  "department": "Projektering",
+  "email": "jg@deberventilation.dk",
+  "phone": "",
+  "experience": "5+ år",
+  "education": "",
+  "bio": "Jane Gram er tegner hos Deber Ventilation og udarbejder tekniske tegninger og dokumentation for ventilationsprojekter. Hun arbejder tæt sammen med ingeniører og projektledere for at sikre korrekte tegningsgrundlag.",
+  "image": "/api/attachments/team-portrait.png",
+  "expertise": [
+    "Teknisk tegning",
+    "CAD",
+    "Dokumentation",
+    "Projektering"
+  ],
+  "certifications": [],
+  "specialties": [
+    "Ventilationstegning",
+    "CAD-tegning",
+    "Teknisk dokumentation"
+  ],
+  "isLeader": false,
+  "order": 11
+}

@@ -1,0 +1,27 @@
+{
+  "name": "Michael Nielsen",
+  "position": "Servicetekniker",
+  "department": "Service",
+  "email": "mn@deberventilation.dk",
+  "phone": "",
+  "experience": "5+ år",
+  "education": "",
+  "bio": "Michael Nielsen er servicetekniker hos Deber Ventilation og udfører service og vedligeholdelse af ventilationsanlæg. Han har omfattende erfaring med både små og store anlæg.",
+  "image": "/api/attachments/team-portrait.png",
+  "expertise": [
+    "Service",
+    "Vedligeholdelse",
+    "Fejlfinding",
+    "Reparation"
+  ],
+  "certifications": [
+    "Elektrikercertificering"
+  ],
+  "specialties": [
+    "Anlægsservice",
+    "Fejlsøgning",
+    "Forebyggende vedligeholdelse"
+  ],
+  "isLeader": false,
+  "order": 14
+}

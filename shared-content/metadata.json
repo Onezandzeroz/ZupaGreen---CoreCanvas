@@ -1,0 +1,33 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2025-01-15T00:00:00Z",
+  "contentTypes": {
+    "news-post": {
+      "description": "News and blog posts (Seneste nyt)",
+      "directory": "json",
+      "pattern": "news-*.json"
+    },
+    "testimonial": {
+      "description": "Customer testimonials (Hvad vores kunder siger)",
+      "directory": "json",
+      "pattern": "testimonial-*.json"
+    },
+    "case-study": {
+      "description": "Case studies and projects (Udvalgte Projekter)",
+      "directory": "json",
+      "pattern": "case-*.json"
+    },
+    "team-member": {
+      "description": "Team members (Vores Team / Ledelsen)",
+      "directory": "json",
+      "pattern": "team-*.json"
+    }
+  },
+  "news/news-test-news.json": {
+    "attachments": [],
+    "links": [],
+    "createdAt": "2026-03-19T23:05:44.633Z",
+    "type": "news",
+    "template": "news-post"
+  }
+}

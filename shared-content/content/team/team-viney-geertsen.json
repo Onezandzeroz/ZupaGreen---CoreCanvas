@@ -1,0 +1,25 @@
+{
+  "name": "Viney Geertsen",
+  "position": "Servicekoordinator",
+  "department": "Service",
+  "email": "vg@deberventilation.dk",
+  "phone": "+45 6038 7470",
+  "experience": "10+ år",
+  "education": "",
+  "bio": "Viney Geertsen er servicekoordinator hos Deber Ventilation og koordinerer serviceopgaver og kundekontakt. Hun sikrer at servicebesøg planlægges effektivt og at kunderne modtager hurtig og professionel hjælp.",
+  "image": "/api/attachments/team-portrait.png",
+  "expertise": [
+    "Koordinering",
+    "Serviceplanlægning",
+    "Kundekontakt",
+    "Planlægning"
+  ],
+  "certifications": [],
+  "specialties": [
+    "Servicekoordinering",
+    "Kundeservice",
+    "Planlægning"
+  ],
+  "isLeader": false,
+  "order": 6
+}
